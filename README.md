@@ -30,6 +30,7 @@ libxcursor-dev libxrandr-dev libxi-dev`
 - **gcc >= 9**
 - **g++ >= 9**
 - **git**
+- **gtk3-devel**
 - **cmake >= 3.25**
 - **libX11-devel** 
 - **libXrandr-devel** 
@@ -40,7 +41,7 @@ libxcursor-dev libxrandr-dev libxi-dev`
 - **wayland-protocols-devel**
 
 You can use the following exemple command to install them:<br>
-`sudo dnf install gcc g++ git cmake libX11-devel libXrandr-devel libXinerama-devel 
+`sudo dnf install gcc g++ git gtk3-devel cmake libX11-devel libXrandr-devel libXinerama-devel 
 libXcursor-devel libXi-devel mesa-libGL-devel`
 
 ### MacOS
